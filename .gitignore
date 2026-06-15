@@ -1,0 +1,32 @@
+# Собранный Go-бинарь
+/go/pidmem-from-ramdump
+/go/cmd/pidmem-from-ramdump/pidmem-from-ramdump
+
+# Артефакты Go
+*.test
+*.out
+/go/vendor/
+
+# Нативные библиотеки MemProcFS (получаются/собираются отдельно, не в репо)
+*.so
+info.db
+Symbols/
+
+# Образы памяти и выходные дампы
+*.raw
+*.dmp
+*.mem
+*.crashdump
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Редакторы / ОС
+.vscode/
+.idea/
+*.swp
+.DS_Store

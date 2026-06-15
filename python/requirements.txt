@@ -1,0 +1,8 @@
+# pidmem-from-ramdump.py использует ТОЛЬКО стандартную библиотеку Python
+# (ctypes, argparse, os, sys); тесты — на встроенном unittest.
+# Сторонних pip-пакетов не требуется.
+#
+# Рантайм-зависимость (НЕ устанавливается через pip):
+#   нативные библиотеки MemProcFS — vmm.so и leechcore.so. Они загружаются
+#   через ctypes по пути из --mpf-dir / переменной окружения MPF_DIR.
+#   Собрать/получить отдельно: https://github.com/ufrisk/MemProcFS
